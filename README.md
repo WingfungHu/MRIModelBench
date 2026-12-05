@@ -88,13 +88,13 @@ Preprocessing performs exact-duplicate removal, stratified splitting, grayscale 
 To regenerate the main comparison table and figure from the saved
 experimental metrics, run the following command from the repository root:
 
-1. Open `notebooks/Main_Results.ipynb`.
+1. Open `results/Main_Results.ipynb`.
 2. Select the project's Python virtual environment.
 3. Execute all cells using **Run All**.
 
-- **Input:** `notebooks/model_metrics.csv`
-- **Output table:** `notebooks/main_results.csv`
-- **Output figure:** `notebooks/model_comparison.png`
+- **Input:** `results/model_metrics.csv`
+- **Output table:** `results/main_results.csv`
+- **Output figure:** `results/model_comparison.png`
 - **Expected runtime:** 2.1s
 
 This notebook consolidates previously recorded experimental metrics
